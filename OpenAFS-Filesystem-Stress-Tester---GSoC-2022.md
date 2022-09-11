@@ -1,5 +1,5 @@
 # Google Summer of Code 2022 - OpenAFS Filesystem Stress Tester
-### _Contributor: _ Arnav Jhingran
+### _Contributor:_ Arnav Jhingran
 ### _Mentor:_ Michael Meffle
 
 ## Information
