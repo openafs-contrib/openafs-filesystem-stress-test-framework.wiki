@@ -17,10 +17,12 @@ A necessity of this stress tester was visualizing trends in performance overtime
 Following the completion of the test, the user can run ```make viewplots``` in order to obtain a scatter plot visualization of the collected data. 
 
 _Example Visuals (from a local test)_
-IO Metrics
+
+_IO Metrics_
 ![rename-metrics](https://user-images.githubusercontent.com/35789959/189549277-36877309-3639-49c9-824c-cefbc74ffa73.png)
 ![append-metrics](https://user-images.githubusercontent.com/35789959/189549393-c034e6f1-9d0b-4413-a1c9-04139e707843.png)
-Throughput
+
+_Throughput_
 ![cached_read-metrics-rand](https://user-images.githubusercontent.com/35789959/189549399-fefeb021-af89-4c5b-b1ba-540b44e0084e.png)
 
 
