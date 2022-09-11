@@ -7,7 +7,7 @@ While tailored towards the needs and use cases of the OpenAFS project, the [Open
 
 ## Testing Features
 The full feature set is outlined in [the README file](https://github.com/openafs-contrib/openafs-filesystem-stress-test-framework#readme)
-but in summary: the tester is **fully configurable** and allows for full control over the frequency of _IO operations_, _metadata operations_, _size_, and _time duration _for a given stress test. 
+but in summary: the tester is **fully configurable** and allows for full control over the frequency of _IO operations_, _metadata operations_, _size_, and the _time duration_ for a given stress test, among other features. 
 
 The tester can be setup simply by running ```make init``` and deployed through ```make run```
 
