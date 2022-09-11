@@ -14,6 +14,8 @@ The tester can be setup simply by running ```make init``` and deployed through `
 ## Performance Visualization
 A necessity of this stress tester was visualizing trends in performance overtime to evaluate system performance. Whenever a file operation occurs, relevant data i.e time of operation or data throughput is recorded and stored. 
 
+Currently time taken to rename, delete, create, and append are measured and the Mb/s throughput of a sequential and random-access read are measured. 
+
 Following the completion of the test, the user can run ```make viewplots``` in order to obtain a scatter plot visualization of the collected data. 
 
 _Example Visuals (from a local test)_
