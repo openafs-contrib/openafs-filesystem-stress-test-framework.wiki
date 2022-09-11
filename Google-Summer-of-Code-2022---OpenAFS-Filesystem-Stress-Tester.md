@@ -29,6 +29,6 @@ _Example Visuals (from a local test)_
 ## AFS Deployment
 Currently deploying on AFS is simply done through manually loading the tester onto any VM running an AFS client.
 ### Future work
-While outside of the scope of this project, the final step will be deploy the tester through Ansible to allow for seamless testing. Possible integration into the RoboTesting suite will be looked into as well. 
+While outside of the scope of this project, the final step will be to deploy the tester through Ansible to allow for seamless testing. Possible integration into the RoboTesting suite will be looked into as well. 
 
 
