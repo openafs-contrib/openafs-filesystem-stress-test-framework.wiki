@@ -19,6 +19,8 @@ Currently time taken to rename, delete, create, and append are measured and the 
 Following the completion of the test, the user can run ```make viewplots``` in order to obtain a scatter plot visualization of the collected data. 
 
 _Example Visuals (from a local test)_
+The tester also produces vector images with much better fidelity
+
 ![append-metrics](https://user-images.githubusercontent.com/35789959/189566690-341f961f-105e-4a8e-9c5b-cdd3b33c0fc8.png)
 
 ![delete-metrics](https://user-images.githubusercontent.com/35789959/189566793-773e5bc5-9a4e-4bb0-bac6-cad8f8a5c1dd.png)
