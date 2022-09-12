@@ -1,10 +1,18 @@
 # Google Summer of Code 2022 - OpenAFS Filesystem Stress Tester
 ### _Contributor:_ Arnav Jhingran
+**[Email]**(arniejhingran@gmail.com)
+**[github](github.com/ajhingran)**
+
 ### _Mentor:_ Michael Meffle
 
+### Contributor Work
+[repository](https://github.com/openafs-contrib/openafs-filesystem-stress-test-framework)
+The tester was built from the ground up throughout the coding period. 
 
 ## General Information
 While tailored towards the needs and use cases of the OpenAFS project, the [OpenAFS Filesystem Stress Tester](https://github.com/openafs-contrib/openafs-filesystem-stress-test-framework) (FST) is a general purpose filesystem stress tester written in **C** that allows users to measure the performance of their file system under different load environments. 
+
+
 
 ## Testing Features
 The full feature set is outlined in [the README file.](https://github.com/openafs-contrib/openafs-filesystem-stress-test-framework#readme)
