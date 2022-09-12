@@ -2,18 +2,30 @@
 ### _Contributor:_ Arnav Jhingran
 ### _Mentor:_ Michael Meffle
 
+
 ## General Information
 While tailored towards the needs and use cases of the OpenAFS project, the [OpenAFS Filesystem Stress Tester](https://github.com/openafs-contrib/openafs-filesystem-stress-test-framework) (FST) is a general purpose filesystem stress tester written in **C** that allows users to measure the performance of their file system under different load environments. 
 
 ## Testing Features
-The full feature set is outlined in [the README file](https://github.com/openafs-contrib/openafs-filesystem-stress-test-framework#readme)
-but in summary: the tester is **fully configurable** and allows for full control over the frequency of _IO operations_, _metadata operations_, _scope_, and the _time duration_ for a given stress test, among other features. 
+The full feature set is outlined in [the README file.](https://github.com/openafs-contrib/openafs-filesystem-stress-test-framework#readme)
+
+The tester is **fully configurable** and allows for full control over the frequency of _IO operations_, _metadata operations_, and other relevant testing parameters.
 
 The tester can be setup simply by running ```make init``` and deployed through ```make run```
 
 ## How it works
 
+The tester's utilizes the monkey-testing ideology for performance stress testing. Essentially the goal of the tester was to perform random operations on random files over a given period of time and record performance throughout the testing period. 
 
+The tester has a predefined set of operations: create, read, append/write, copy, rename, delete that are randomly chosen to be executed on a randomly selected file. 
+
+Each test directory will have certain files designated for reading(will be testfiles0 to testfileN where n is the number of read files set in the config). These read files are generated to be of 1gb in size and filled with random bytes of data to prevent any processor short cutting during testing.  
+
+Following the initialization of the test directories, the tester spawns n number of processes to run in parallel along all of the test directories. This way additional load is generated both on the file-system and the system itself as each process is manipulating random test files simultaneously instead of one process doing so sequentially. The number of processes spawned are determined by the number of cores available as defined in the config file and the number of test directories the user wants to generate. 
+
+Throughout the duration of the test each process will randomly generate a file path to a file in its set of directories and then based on the defined likelihood of an operation occurring(done in the config) the tester has a x% chance of performing the given operation on a file. 
+
+Each operation except for the read sequential and random access read record the wall time taken to complete said operation. These data points are stored in corresponding .txt files that are stored in the metrics folder in order to evaluate performance. The read operations record the bytes per second throughput for the given file being read.  
 
 ## Performance Visualization
 A necessity of this stress tester was visualizing trends in performance overtime to evaluate system performance. Whenever a file operation occurs, relevant data i.e time of operation or data throughput is recorded and stored. 
