@@ -21,6 +21,7 @@ Following the completion of the test, the user can run ```make viewplots``` in o
 _Example Visuals (from a local test)_
 
 ![rename-metrics](https://user-images.githubusercontent.com/35789959/189549277-36877309-3639-49c9-824c-cefbc74ffa73.png)
+[append-metrics.pdf](https://github.com/openafs-contrib/openafs-filesystem-stress-test-framework/files/9544310/append-metrics.pdf)
 
 ![append-metrics](https://user-images.githubusercontent.com/35789959/189549393-c034e6f1-9d0b-4413-a1c9-04139e707843.png)
 
