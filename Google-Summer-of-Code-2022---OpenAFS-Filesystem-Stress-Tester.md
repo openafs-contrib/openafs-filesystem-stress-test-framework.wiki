@@ -6,7 +6,8 @@
 ### _Mentor:_ Michael Meffle
 
 ### Contributor Work
-[repository](https://github.com/openafs-contrib/openafs-filesystem-stress-test-framework)
+[This repository](https://github.com/openafs-contrib/openafs-filesystem-stress-test-framework)
+
 The tester was built from the ground up throughout the coding period. 
 
 ## General Information
