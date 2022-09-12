@@ -21,9 +21,9 @@ Following the completion of the test, the user can run ```make viewplots``` in o
 _Example Visuals (from a local test)_
 ![append-metrics](https://user-images.githubusercontent.com/35789959/189566690-341f961f-105e-4a8e-9c5b-cdd3b33c0fc8.png)
 
-![cached_read-metrics-rand](https://user-images.githubusercontent.com/35789959/189566709-771c679b-c981-4848-8b89-1444d0651b71.png)
+![delete-metrics](https://user-images.githubusercontent.com/35789959/189566793-773e5bc5-9a4e-4bb0-bac6-cad8f8a5c1dd.png)
 
-![create-metrics](https://user-images.githubusercontent.com/35789959/189566724-e087040b-878a-4781-8190-b512a295e532.png)
+![rename-metrics](https://user-images.githubusercontent.com/35789959/189566802-3386dfc9-f8fc-47e6-aa97-f1cf93d37d58.png)
 
 
 ## AFS Deployment
