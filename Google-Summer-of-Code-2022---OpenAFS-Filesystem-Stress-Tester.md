@@ -12,7 +12,7 @@
 The tester was built from the ground up throughout the coding period. 
 
 ## General Information
-While tailored towards the needs and use cases of the OpenAFS project, the [OpenAFS Filesystem Stress Tester](https://github.com/openafs-contrib/openafs-filesystem-stress-test-framework) (FST) is a general purpose filesystem stress tester written in **C** that allows users to measure the performance of their file system under different load environments. 
+While tailored towards the needs and use cases of the OpenAFS project, the [OpenAFS Filesystem Stress Tester](https://github.com/openafs-contrib/openafs-filesystem-stress-test-framework) is a general purpose filesystem stress tester written in **C** that allows users to measure the performance of their file system under different load environments. 
 
 
 
