@@ -11,6 +11,10 @@ but in summary: the tester is **fully configurable** and allows for full control
 
 The tester can be setup simply by running ```make init``` and deployed through ```make run```
 
+## How it works
+
+
+
 ## Performance Visualization
 A necessity of this stress tester was visualizing trends in performance overtime to evaluate system performance. Whenever a file operation occurs, relevant data i.e time of operation or data throughput is recorded and stored. 
 
