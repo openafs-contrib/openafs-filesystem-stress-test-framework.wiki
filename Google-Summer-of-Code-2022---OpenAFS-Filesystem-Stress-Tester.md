@@ -2,7 +2,7 @@
 ### _Contributor:_ Arnav Jhingran
 **[Email](arniejhingran@gmail.com)**: arniejhingran@gmail.com
 
-**[Github](github.com/ajhingran)**: github.com/ajhingran
+**[Github](github.com/ajhingran)**: ajhingran
 
 ### _Mentor:_ Michael Meffle
 
